@@ -218,6 +218,7 @@ symfony/event-dispatcher            v8.1.5            php-composer
 symfony/event-dispatcher-contracts  v3.7.1            php-composer    
 symfony/filesystem                  v8.1.0            php-composer    
 symfony/finder                      v8.1.10           php-composer    
+symfony/html-sanitizer              v8.2.2            php-composer    
 symfony/http-foundation             v8.1.10           php-composer    
 symfony/http-kernel                 v8.1.10           php-composer    
 symfony/mailer                      v8.1.10           php-composer    
